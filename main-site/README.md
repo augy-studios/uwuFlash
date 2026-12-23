@@ -45,6 +45,15 @@ WebView; from 1.1.0 the app is Flutter and doesn't load this page. See
 The dependency direction is one way: `app.js` imports everything, `deck.js`
 imports nothing. Nothing imports `app.js`.
 
+## Liquid glass
+
+The Edge Tray, toast, update bar and windows are liquid glass, to
+`docs/liquid-glass-spec.md` at the repo root: they bend the page behind them in
+Chromium, and are frosted with lit edges elsewhere. The preview and panels are
+content, so they stay plain. `js/glass-page.js` and `css/liquid-glass.css` are
+copied from the spec unchanged; `js/glass.js` says what is glass here. Graphics
+Low in the Theme window brings back the plain frosted glass.
+
 ## Running it
 
 Any static server works. The service worker needs `localhost` or https, so

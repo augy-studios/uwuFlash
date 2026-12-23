@@ -69,6 +69,7 @@
     <meta property="og:description" content="Write text on the screen, add a picture, and hold it up like your personal handheld signboard." />
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+    <link rel="stylesheet" href="/css/liquid-glass.css">
     <link rel="stylesheet" href="/style.css">
     <meta name="theme-color" content="#ccffcc" />
 
@@ -394,12 +395,19 @@
                 <button class="mode-btn mode-btn-wide" type="button" data-mode="time" aria-pressed="false"><span data-icon="clock"></span>Time-based</button>
             </div>
             <p class="mode-note" id="modeNote" hidden></p>
+            <p class="modal-section-label">Graphics</p>
+            <div class="mode-toggle" role="group" aria-label="Graphics quality">
+                <button class="mode-btn" type="button" data-glass-quality="high" aria-pressed="true">High</button>
+                <button class="mode-btn" type="button" data-glass-quality="low" aria-pressed="false">Low</button>
+            </div>
+            <p class="mode-note">High is liquid glass. Low is plain frosted glass, for a slower device.</p>
             <p class="modal-section-label">Brand colour</p>
             <div class="swatch-grid" id="swatchGrid"></div>
         </div>
     </div>
 
     <script type="module" src="/js/app.js"></script>
+    <script type="module" src="/js/glass.js"></script>
 </body>
 
 </html>

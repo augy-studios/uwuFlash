@@ -136,6 +136,12 @@ presented, and pictures on the cards next to it, are sent; what you are
 editing stays on your device. The exception is **Send cards**, which sends the
 whole deck, hidden layers included, because that is what it is for.
 
+## Liquid glass
+
+The website's Edge Tray, toast, update bar and windows are liquid glass, with a
+High and Low graphics setting in the Theme window. The spec, with the full code,
+is [docs/liquid-glass-spec.md](docs/liquid-glass-spec.md).
+
 ## For developers
 
 The app is in [`main-site/`](main-site/) and its own
