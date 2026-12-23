@@ -16,7 +16,7 @@
    update bar, which posts the message handled at the bottom of this file.
    See update-bar-spec.md at the repo root. */
 
-const VERSION = 16;
+const VERSION = 17;
 const CACHE = `uwuFlash-${VERSION}`;
 
 /* Everything the app needs to start with no network at all. The editor, the
@@ -41,6 +41,7 @@ const ASSETS = [
   "/js/ticker.js",
   "/js/tray.js",
   "/js/glass.js",
+  "/js/glass-blobs.js",
   "/js/glass-page.js",
   "/js/screen.js",
   // The Android app's side. Loaded by every page, and inert in a browser.
